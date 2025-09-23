@@ -1,0 +1,31 @@
+1.<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Video Tutorials</title>
+</head>
+<body>
+  <main>
+    <h1>My Favorite Video Tutorials</h1>
+    <p>Explore a selection of educational videos I enjoy, covering web development, programming, and design tips.</p>
+
+    <section>
+      <h2>HTML Basics</h2>
+      <p>This video introduces the fundamentals of HTML, including elements, attributes, and structure.</p>
+      <iframe src="https://www.youtube.com/embed/pQN-pnXPaVg" title="HTML Basics Tutorial" width="500" height="300" allowfullscreen></iframe>
+    </section>
+
+    <section>
+      <h2>CSS Styling</h2>
+      <p>Learn how to style your web pages with CSS, including selectors, properties, and responsive design.</p>
+      <iframe src="https://www.youtube.com/embed/yfoY53QXEnI" title="CSS Styling Tutorial" width="560" height="315" allowfullscreen></iframe>
+    </section>
+
+    <section>
+      <h2>JavaScript Fundamentals</h2>
+      <p>This tutorial covers the basics of JavaScript, including variables, functions, and DOM manipulation.</p>
+      <iframe src="https://www.youtube.com/embed/W6NZfCO5SIk" title="JavaScript Fundamentals" width="560" height="315" allowfullscreen></iframe>
+    </section>
+  </main>
+</body>
+</html>
