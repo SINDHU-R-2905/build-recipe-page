@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Video Tutorials</title>
+</head>
+<body>
+  <main>
+    <h1>My Favorite  cartoon Videos </h1>
+    <p>Explore a selection of cartoon videos </p>
+
+    <section>
+      <h2>TOM AND JERRY</h2>
+      <p>The series revolves around Tom’s endless attempts to catch Jerry, usually ending in humorous failure.
+
+Episodes rely heavily on physical comedy and slapstick humor rather than dialogue.</p>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/t0Q2otsqC4I?si=gneeMxGLy13HcZ5Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>    </section>
+
+    <section>
+      <h2>WE BARE BEARS</h2>
+<P>Combines humor, heartwarming moments, and slice-of-life adventures.
+
+Bears often get into funny situations due to their naivety or attempts to be “normal”</P>    
+<iframe width="560" height="315" src="https://www.youtube.com/embed/eqnuoIuJQXI?si=5HDKsbVFmM1ZZdm4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</section>
+
+    <section>
+      <h2>SHINCHAN</h2>
+      <p>Explores themes like family life, friendship, and social situations through comedy.
+
+Often shows innocence mixed with hilarious troublemaking.</p>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/NHt1IJiNcXg?si=5apxQ2c4644-P6sA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>    </section>
+  </main>
+</body>
+</html>
