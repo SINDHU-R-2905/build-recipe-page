@@ -1,0 +1,41 @@
+1.<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Explore amazing travel opportunities with Wanderlust Travel Agency, offering group travels and private tours to the world's top destinations.">
+  <title>Wanderlust Travel Agency</title>
+</head>
+<body>
+  <h1>Top Travel Destinations</h1>
+  <p>Welcome to Wanderlust Travel Agency! We offer unforgettable travel opportunities designed to match every style, from group adventures to private getaways.</p>
+
+  <h2>Packages</h2>
+  <p>Choose from our carefully designed packages to make your journey more enjoyable.</p>
+  <ul>
+    <li><a href="https://www.freecodecamp.org/learn" target="_blank">Group Travels</a></li>
+    <li><a href="https://www.freecodecamp.org/learn" target="_blank">Private Tours</a></li>
+  </ul>
+
+  <h2>Top Itineraries</h2>
+  <figure>
+    <a href="https://www.freecodecamp.org/learn" target="_blank">
+      <img src="https://cdn.freecodecamp.org/curriculum/labs/colosseo.jpg" alt="Eiffel Tower in Paris">
+    </a>
+    <figcaption>Romantic Paris Getaway</figcaption>
+  </figure>
+
+  <figure>
+    <a href="https://www.freecodecamp.org/learn" target="_blank">
+      <img src="https://cdn.freecodecamp.org/curriculum/labs/alps.jpg" alt="Temple in Kyoto, Japan">
+    </a>
+    <figcaption>Historical Kyoto Tour</figcaption>
+  </figure>
+
+  <figure>
+    <a href="https://www.freecodecamp.org/learn" target="_blank">
+      <img src="https://cdn.freecodecamp.org/curriculum/labs/sea.jpg" alt="Beach in Maldives">
+    </a>
+    <figcaption>Tropical Maldives Escape</figcaption>
+  </figure>
+</body>
+</html>
